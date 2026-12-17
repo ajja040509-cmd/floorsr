@@ -1,12 +1,19 @@
-primary_region = "fra"
+# fly.toml app configuration file generated for floorsr-e5g2ja on 2026-12-17T00:58:46Z
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
 
+app = 'floorsr-e5g2ja'
+primary_region = 'iad'
+
+[build]
 [http_service]
   internal_port = 8080
   force_https = true
-  auto_stop_machines = "off"
+  auto_stop_machines = 'off'
   auto_start_machines = true
   min_machines_running = 1
 
 [[vm]]
-  size = "shared-cpu-1x"
-  memory = "256mb"
+  size = 'shared-cpu-1x'
+  memory = '256mb'
